@@ -1,0 +1,15 @@
+{
+  "name": "sika-product-recommender",
+  "version": "1.0.0",
+  "description": "Sika product recommendation app — match project requirements to the right product",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "extract": "node scripts/extractPDF.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "pdf-parse": "^1.1.1"
+  }
+}

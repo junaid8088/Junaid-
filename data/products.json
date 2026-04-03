@@ -1,0 +1,422 @@
+[
+  {
+    "id": "sika-001",
+    "name": "Sikaflex-221",
+    "description": "Multi-purpose, one-component, moisture-curing, elastic adhesive sealant. Suitable for sealing and bonding a wide variety of materials in construction and manufacturing.",
+    "applications": ["sealing", "bonding"],
+    "substrates": ["metal", "concrete", "masonry", "plastic", "wood"],
+    "environments": ["indoor", "outdoor"],
+    "performance": ["flexibility", "uv resistance"],
+    "features": ["1-component", "paintable", "elastic"]
+  },
+  {
+    "id": "sika-002",
+    "name": "Sikaflex-291",
+    "description": "One-component, moisture-curing, elastic marine adhesive sealant. Ideal for permanent elastic sealing and bonding in marine applications.",
+    "applications": ["sealing", "bonding"],
+    "substrates": ["metal", "glass", "plastic", "wood"],
+    "environments": ["outdoor", "wet area"],
+    "performance": ["flexibility", "chemical resistance", "uv resistance"],
+    "features": ["1-component", "marine grade", "elastic"]
+  },
+  {
+    "id": "sika-003",
+    "name": "Sikaflex-252",
+    "description": "One-component, moisture-curing, elastic structural adhesive. Used for structural bonding and sealing of panels, frames and components in vehicles and transportation.",
+    "applications": ["bonding", "sealing"],
+    "substrates": ["metal", "glass", "plastic"],
+    "environments": ["indoor", "outdoor"],
+    "performance": ["high strength", "flexibility"],
+    "features": ["structural adhesive", "non-sag", "elastic"]
+  },
+  {
+    "id": "sika-004",
+    "name": "Sikasil-C",
+    "description": "One-component, neutral-curing silicone sealant for general glazing, curtain walling, and perimeter sealing applications.",
+    "applications": ["sealing"],
+    "substrates": ["glass", "metal", "concrete", "masonry"],
+    "environments": ["indoor", "outdoor"],
+    "performance": ["flexibility", "uv resistance"],
+    "features": ["silicone", "neutral cure", "non-staining"]
+  },
+  {
+    "id": "sika-005",
+    "name": "Sikasil-WS",
+    "description": "One-component, neutral-curing, weatherseal silicone sealant for weatherproofing joints in structural glazing and curtain wall systems.",
+    "applications": ["sealing"],
+    "substrates": ["glass", "metal", "concrete"],
+    "environments": ["outdoor", "high temperature"],
+    "performance": ["flexibility", "uv resistance", "chemical resistance"],
+    "features": ["silicone", "weatherseal", "movement joint"]
+  },
+  {
+    "id": "sika-006",
+    "name": "Sikasil-GP",
+    "description": "General-purpose, one-component, acetoxy-curing silicone sealant for sealing and glazing applications in bathrooms, kitchens and general construction.",
+    "applications": ["sealing"],
+    "substrates": ["glass", "metal", "masonry", "tile"],
+    "environments": ["indoor", "wet area"],
+    "performance": ["flexibility"],
+    "features": ["silicone", "acetoxy cure", "mold resistant"]
+  },
+  {
+    "id": "sika-007",
+    "name": "Sikacryl-621",
+    "description": "One-component, water-based, elastic acrylic sealant. Suitable for interior and exterior sealing of construction joints and gaps that can be painted over.",
+    "applications": ["sealing"],
+    "substrates": ["concrete", "masonry", "wood", "gypsum"],
+    "environments": ["indoor", "outdoor"],
+    "performance": ["flexibility"],
+    "features": ["paintable", "water-based", "acrylic"]
+  },
+  {
+    "id": "sika-008",
+    "name": "SikaTop Seal-107",
+    "description": "Two-component, cementitious, flexible waterproofing mortar for wet rooms, balconies, terraces and swimming pools. Protects against water penetration.",
+    "applications": ["waterproofing"],
+    "substrates": ["concrete", "masonry", "tile"],
+    "environments": ["indoor", "outdoor", "wet area", "below ground"],
+    "performance": ["flexibility", "chemical resistance"],
+    "features": ["cementitious", "2-component", "brush-applied"]
+  },
+  {
+    "id": "sika-009",
+    "name": "SikaTop-107 Seal",
+    "description": "Flexible, two-component cementitious waterproofing coating for use in wet areas, swimming pools, foundations and below-grade structures.",
+    "applications": ["waterproofing", "protection"],
+    "substrates": ["concrete", "masonry"],
+    "environments": ["wet area", "below ground", "outdoor"],
+    "performance": ["flexibility", "chemical resistance"],
+    "features": ["2-component", "brush/spray applied"]
+  },
+  {
+    "id": "sika-010",
+    "name": "Sika MonoTop-610",
+    "description": "One-component, polymer-modified, cementitious structural repair mortar for reinforced concrete. Used for large-volume repairs and reprofiles.",
+    "applications": ["repair"],
+    "substrates": ["concrete"],
+    "environments": ["indoor", "outdoor"],
+    "performance": ["high strength", "low shrinkage"],
+    "features": ["1-component", "structural", "trowel applied"]
+  },
+  {
+    "id": "sika-011",
+    "name": "Sika MonoTop-612 N",
+    "description": "One-component, fiber-reinforced, cementitious repair mortar for structural reinforced concrete. Suitable for overhead and vertical applications.",
+    "applications": ["repair"],
+    "substrates": ["concrete"],
+    "environments": ["indoor", "outdoor"],
+    "performance": ["high strength", "low shrinkage"],
+    "features": ["fiber-reinforced", "non-sag", "overhead use", "thixotropic"]
+  },
+  {
+    "id": "sika-012",
+    "name": "Sika MonoTop-623",
+    "description": "Two-component, polymer-modified, cementitious mortar for large-area repair, levelling and reprofile of concrete and masonry surfaces.",
+    "applications": ["repair"],
+    "substrates": ["concrete", "masonry"],
+    "environments": ["indoor", "outdoor"],
+    "performance": ["high strength", "low shrinkage"],
+    "features": ["2-component", "structural repair", "trowel applied"]
+  },
+  {
+    "id": "sika-013",
+    "name": "SikaRepair-224",
+    "description": "Ready-to-use, one-component, cementitious mortar for patching and repairing damaged concrete surfaces in industrial and civil engineering structures.",
+    "applications": ["repair"],
+    "substrates": ["concrete"],
+    "environments": ["indoor", "outdoor", "high traffic"],
+    "performance": ["high strength", "fast cure"],
+    "features": ["1-component", "patch repair", "fast setting"]
+  },
+  {
+    "id": "sika-014",
+    "name": "SikaRepair-330",
+    "description": "Two-component, epoxy-based repair mortar for high-strength structural repair of concrete. Excellent chemical resistance for industrial environments.",
+    "applications": ["repair"],
+    "substrates": ["concrete", "metal"],
+    "environments": ["indoor", "outdoor", "high traffic", "chemical exposure"],
+    "performance": ["high strength", "chemical resistance", "fast cure"],
+    "features": ["epoxy", "2-component", "structural repair"]
+  },
+  {
+    "id": "sika-015",
+    "name": "SikaGrout-214-11",
+    "description": "One-component, cementitious, non-shrink precision grout for grouting base plates, machinery foundations and pre-cast elements.",
+    "applications": ["grouting", "anchoring"],
+    "substrates": ["concrete", "metal"],
+    "environments": ["indoor", "outdoor"],
+    "performance": ["high strength", "low shrinkage"],
+    "features": ["non-shrink", "free-flow", "1-component"]
+  },
+  {
+    "id": "sika-016",
+    "name": "SikaGrout-314",
+    "description": "Cementitious, non-shrink, free-flow precision grout with high early strength. Used for anchoring and grouting machinery and structural elements.",
+    "applications": ["grouting", "anchoring"],
+    "substrates": ["concrete"],
+    "environments": ["indoor", "outdoor"],
+    "performance": ["high strength", "low shrinkage", "fast cure"],
+    "features": ["non-shrink", "free-flow", "high early strength"]
+  },
+  {
+    "id": "sika-017",
+    "name": "Sika Anchorfix-1",
+    "description": "One-component, polyester-based chemical anchor for non-cracked concrete, masonry and natural stone. Suitable for dry and non-water saturated base materials.",
+    "applications": ["anchoring"],
+    "substrates": ["concrete", "masonry"],
+    "environments": ["indoor", "outdoor"],
+    "performance": ["high strength", "fast cure"],
+    "features": ["chemical anchor", "1-component", "cartridge applied"]
+  },
+  {
+    "id": "sika-018",
+    "name": "Sika Anchorfix-3001",
+    "description": "Two-component, epoxy acrylate-based chemical anchor for use in cracked and non-cracked concrete. High load capacity, suitable for seismic conditions.",
+    "applications": ["anchoring"],
+    "substrates": ["concrete"],
+    "environments": ["indoor", "outdoor"],
+    "performance": ["high strength"],
+    "features": ["chemical anchor", "2-component", "cracked concrete", "seismic approved"]
+  },
+  {
+    "id": "sika-019",
+    "name": "Sikafloor-150",
+    "description": "Two-component, epoxy primer for porous and non-porous cementitious substrates before application of epoxy or polyurethane floor coatings.",
+    "applications": ["flooring", "protection"],
+    "substrates": ["concrete"],
+    "environments": ["indoor"],
+    "performance": ["chemical resistance"],
+    "features": ["epoxy primer", "low viscosity", "penetrating"]
+  },
+  {
+    "id": "sika-020",
+    "name": "Sikafloor-161",
+    "description": "Two-component, solvent-free epoxy resin for sealing and priming concrete floors. Provides a durable, chemical resistant seal for industrial flooring.",
+    "applications": ["flooring", "protection"],
+    "substrates": ["concrete"],
+    "environments": ["indoor", "chemical exposure"],
+    "performance": ["chemical resistance", "high strength"],
+    "features": ["epoxy", "solvent-free", "seamless"]
+  },
+  {
+    "id": "sika-021",
+    "name": "Sikafloor-263 SL",
+    "description": "Two-component, self-leveling epoxy floor coating for interior industrial and commercial flooring. Produces a smooth, hard-wearing and easy-to-clean surface.",
+    "applications": ["flooring"],
+    "substrates": ["concrete"],
+    "environments": ["indoor", "high traffic"],
+    "performance": ["chemical resistance", "high strength"],
+    "features": ["self-leveling", "epoxy", "seamless", "easy to clean"]
+  },
+  {
+    "id": "sika-022",
+    "name": "Sikafloor-264",
+    "description": "Two-component, solvent-free, pigmented epoxy resin floor coating. Used for decorative and protective coating of concrete and screed floors in commercial and industrial areas.",
+    "applications": ["flooring", "protection"],
+    "substrates": ["concrete"],
+    "environments": ["indoor", "high traffic"],
+    "performance": ["chemical resistance", "uv resistance"],
+    "features": ["epoxy", "decorative", "pigmented", "solvent-free"]
+  },
+  {
+    "id": "sika-023",
+    "name": "Sikafloor-220 W Confort",
+    "description": "Two-component, waterborne polyurethane floor coating with matte finish. Suitable for car parks, ramps and areas exposed to vehicles and traffic.",
+    "applications": ["flooring", "protection", "waterproofing"],
+    "substrates": ["concrete"],
+    "environments": ["indoor", "outdoor", "high traffic"],
+    "performance": ["flexibility", "chemical resistance", "uv resistance"],
+    "features": ["polyurethane", "waterborne", "anti-skid possible"]
+  },
+  {
+    "id": "sika-024",
+    "name": "Sikafloor-3 QuartzTop",
+    "description": "One-component, dry shake, quartz aggregate hardener for new concrete floors. Increases surface hardness and wear resistance of industrial floors.",
+    "applications": ["flooring"],
+    "substrates": ["concrete"],
+    "environments": ["indoor", "high traffic"],
+    "performance": ["high strength"],
+    "features": ["dry shake", "surface hardener", "quartz aggregate"]
+  },
+  {
+    "id": "sika-025",
+    "name": "Sikagard-550 W Elastic",
+    "description": "Elastic, waterborne facade coating for above-grade exterior concrete and masonry. Provides crack-bridging ability and protection against driving rain.",
+    "applications": ["protection", "waterproofing"],
+    "substrates": ["concrete", "masonry"],
+    "environments": ["outdoor"],
+    "performance": ["flexibility", "uv resistance"],
+    "features": ["crack-bridging", "breathable", "waterborne", "facade"]
+  },
+  {
+    "id": "sika-026",
+    "name": "Sikagard-670 W",
+    "description": "Transparent, solvent-free, silane/siloxane water repellent for concrete and masonry surfaces. Protects without changing the appearance of the surface.",
+    "applications": ["protection"],
+    "substrates": ["concrete", "masonry"],
+    "environments": ["outdoor"],
+    "performance": ["chemical resistance"],
+    "features": ["transparent", "water repellent", "breathable", "silane/siloxane"]
+  },
+  {
+    "id": "sika-027",
+    "name": "SikaProof-A",
+    "description": "Pre-applied, fully bonded, composite waterproofing membrane for below-ground structures, tunnels and foundations. Adheres to the concrete cast against it.",
+    "applications": ["waterproofing"],
+    "substrates": ["concrete"],
+    "environments": ["below ground"],
+    "performance": ["chemical resistance"],
+    "features": ["pre-applied", "fully bonded", "sheet membrane"]
+  },
+  {
+    "id": "sika-028",
+    "name": "Sika Waterbar",
+    "description": "PVC waterstop profiles for sealing construction joints and connection joints in water-retaining and water-excluding concrete structures.",
+    "applications": ["waterproofing", "sealing"],
+    "substrates": ["concrete"],
+    "environments": ["below ground", "wet area"],
+    "performance": ["chemical resistance"],
+    "features": ["waterstop", "PVC", "construction joint"]
+  },
+  {
+    "id": "sika-029",
+    "name": "Sika Injection-101 RC",
+    "description": "Low viscosity, hydrophilic acrylic resin for crack injection and sealing of active water leaks in concrete structures.",
+    "applications": ["injection", "waterproofing", "repair"],
+    "substrates": ["concrete"],
+    "environments": ["indoor", "outdoor", "below ground", "wet area"],
+    "performance": ["flexibility", "chemical resistance"],
+    "features": ["injection resin", "hydrophilic", "active leaks", "low viscosity"]
+  },
+  {
+    "id": "sika-030",
+    "name": "Sika Injection-306",
+    "description": "Two-component, solvent-free epoxy resin for structural crack injection in concrete. Restores structural integrity of load-bearing elements.",
+    "applications": ["injection", "repair"],
+    "substrates": ["concrete"],
+    "environments": ["indoor", "outdoor"],
+    "performance": ["high strength", "chemical resistance"],
+    "features": ["epoxy injection", "structural", "2-component", "crack injection"]
+  },
+  {
+    "id": "sika-031",
+    "name": "SikaCem-150",
+    "description": "Liquid polymer admixture for cement mortars and concrete. Improves adhesion, flexibility and waterproofing of sand-cement mixes.",
+    "applications": ["bonding", "waterproofing", "repair"],
+    "substrates": ["concrete", "masonry"],
+    "environments": ["indoor", "outdoor"],
+    "performance": ["flexibility", "chemical resistance"],
+    "features": ["admixture", "polymer", "liquid", "mortar additive"]
+  },
+  {
+    "id": "sika-032",
+    "name": "SikaCem Plasterer",
+    "description": "Liquid polymer admixture for cement and gypsum plasters. Improves workability, adhesion and durability of renders and plasters.",
+    "applications": ["protection", "repair"],
+    "substrates": ["masonry", "concrete", "gypsum"],
+    "environments": ["indoor", "outdoor"],
+    "performance": ["flexibility"],
+    "features": ["plaster additive", "polymer", "liquid", "workability improver"]
+  },
+  {
+    "id": "sika-033",
+    "name": "SikaBond T8",
+    "description": "One-component, moisture-curing, elastic polyurethane adhesive for bonding wooden floors to concrete and other substrates.",
+    "applications": ["bonding", "flooring"],
+    "substrates": ["wood", "concrete"],
+    "environments": ["indoor"],
+    "performance": ["flexibility"],
+    "features": ["parquet adhesive", "elastic", "1-component", "polyurethane"]
+  },
+  {
+    "id": "sika-034",
+    "name": "SikaBond-T21",
+    "description": "Two-component, solvent-free polyurethane adhesive for bonding parquet and wood flooring directly to concrete screeds and subfloors.",
+    "applications": ["bonding", "flooring"],
+    "substrates": ["wood", "concrete"],
+    "environments": ["indoor"],
+    "performance": ["flexibility", "high strength"],
+    "features": ["parquet adhesive", "2-component", "solvent-free", "polyurethane"]
+  },
+  {
+    "id": "sika-035",
+    "name": "SikaFerroGard-903",
+    "description": "Liquid, migrating corrosion inhibitor for application to hardened concrete to protect embedded reinforcement from corrosion.",
+    "applications": ["protection"],
+    "substrates": ["concrete"],
+    "environments": ["outdoor", "chemical exposure"],
+    "performance": ["chemical resistance"],
+    "features": ["corrosion inhibitor", "migrating", "rebar protection"]
+  },
+  {
+    "id": "sika-036",
+    "name": "Sika CarboDur S",
+    "description": "Pultruded carbon fiber reinforced polymer (CFRP) strips for structural strengthening of concrete, masonry and timber elements.",
+    "applications": ["repair", "protection"],
+    "substrates": ["concrete", "masonry", "wood"],
+    "environments": ["indoor", "outdoor"],
+    "performance": ["high strength"],
+    "features": ["CFRP", "structural strengthening", "carbon fiber strips"]
+  },
+  {
+    "id": "sika-037",
+    "name": "SikaWrap-300C",
+    "description": "Dry, unidirectional carbon fiber fabric for structural strengthening and seismic retrofitting of concrete, masonry and timber structures.",
+    "applications": ["repair", "protection"],
+    "substrates": ["concrete", "masonry", "wood"],
+    "environments": ["indoor", "outdoor"],
+    "performance": ["high strength", "flexibility"],
+    "features": ["carbon fiber wrap", "CFRP fabric", "seismic retrofit"]
+  },
+  {
+    "id": "sika-038",
+    "name": "Sika Primer-3N",
+    "description": "One-component, moisture-curing polyurethane primer for porous substrates such as concrete, masonry and wood prior to application of Sikaflex sealants.",
+    "applications": ["sealing", "bonding"],
+    "substrates": ["concrete", "masonry", "wood"],
+    "environments": ["indoor", "outdoor"],
+    "performance": [],
+    "features": ["primer", "polyurethane", "1-component"]
+  },
+  {
+    "id": "sika-039",
+    "name": "Sika Primer-215",
+    "description": "Two-component, solvent-based epoxy primer for smooth substrates such as metals and glass prior to application of Sikaflex adhesive sealants.",
+    "applications": ["bonding", "sealing"],
+    "substrates": ["metal", "glass"],
+    "environments": ["indoor", "outdoor"],
+    "performance": [],
+    "features": ["primer", "epoxy", "2-component", "metal primer"]
+  },
+  {
+    "id": "sika-040",
+    "name": "Sika Curing Membrane",
+    "description": "Solvent-based curing compound for freshly placed concrete. Forms a membrane that retains moisture for optimum hydration of concrete.",
+    "applications": ["curing", "protection"],
+    "substrates": ["concrete"],
+    "environments": ["indoor", "outdoor"],
+    "performance": [],
+    "features": ["curing compound", "spray-applied", "concrete curing"]
+  },
+  {
+    "id": "sika-041",
+    "name": "SikaTop-121 FC",
+    "description": "Fast-curing, one-component, polymer-modified cementitious mortar for repair of concrete elements requiring early return-to-service.",
+    "applications": ["repair"],
+    "substrates": ["concrete"],
+    "environments": ["indoor", "outdoor", "high traffic"],
+    "performance": ["fast cure", "high strength"],
+    "features": ["1-component", "fast setting", "polymer-modified"]
+  },
+  {
+    "id": "sika-042",
+    "name": "Sika Plastocrete-16",
+    "description": "Liquid concrete admixture that acts as plasticizer and water reducer. Improves workability without increasing the water/cement ratio.",
+    "applications": ["grouting", "repair"],
+    "substrates": ["concrete"],
+    "environments": ["indoor", "outdoor"],
+    "performance": ["high strength"],
+    "features": ["admixture", "plasticizer", "water reducer", "concrete additive"]
+  }
+]

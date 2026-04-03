@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sika Product Recommender</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-sika">Sika</span>
+        <span class="logo-tag">Product Recommender</span>
+      </div>
+      <p class="header-sub">Enter your project requirements and we'll find the best Sika product for the job.</p>
+    </div>
+  </header>
+
+  <main>
+    <form id="requirementsForm" class="card form-card">
+      <h2>Project Requirements</h2>
+
+      <div class="form-group">
+        <label for="application">Application Type <span class="required">*</span></label>
+        <select id="application" name="application">
+          <option value="">— Select application —</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Substrate / Surface</label>
+        <div id="substratesGroup" class="checkbox-grid"></div>
+      </div>
+
+      <div class="form-group">
+        <label>Environment / Conditions</label>
+        <div id="environmentsGroup" class="checkbox-grid"></div>
+      </div>
+
+      <div class="form-group">
+        <label>Performance Needs</label>
+        <div id="performanceGroup" class="checkbox-grid"></div>
+      </div>
+
+      <button type="submit" class="btn-primary" id="submitBtn">
+        Find Best Products
+      </button>
+    </form>
+
+    <section id="resultsSection" class="hidden">
+      <div class="results-header">
+        <h2>Recommended Products</h2>
+        <p id="resultsSubtitle"></p>
+      </div>
+      <div id="resultsGrid" class="results-grid"></div>
+    </section>
+
+    <div id="noResults" class="hidden card no-results">
+      <p>No products matched your requirements. Try selecting fewer or different filters.</p>
+    </div>
+
+    <div id="errorBanner" class="hidden error-banner"></div>
+  </main>
+
+  <footer>
+    <p>Powered by Sika product data &mdash; For professional use only</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

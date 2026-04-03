@@ -1,0 +1,337 @@
+/* ── Reset & Base ──────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --sika-red: #d0021b;
+  --sika-dark: #1a1a1a;
+  --sika-gray: #f4f4f4;
+  --sika-border: #e0e0e0;
+  --sika-text: #333;
+  --sika-muted: #666;
+  --sika-success: #2e7d32;
+  --sika-card-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  --radius: 8px;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--sika-gray);
+  color: var(--sika-text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Header ────────────────────────────────────────────────────────────────── */
+header {
+  background: var(--sika-dark);
+  color: white;
+  padding: 28px 24px;
+}
+
+.header-inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.logo {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.logo-sika {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--sika-red);
+  letter-spacing: -1px;
+}
+
+.logo-tag {
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: rgba(255,255,255,0.8);
+}
+
+.header-sub {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.6);
+}
+
+/* ── Main ──────────────────────────────────────────────────────────────────── */
+main {
+  flex: 1;
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 16px;
+  width: 100%;
+}
+
+/* ── Card ──────────────────────────────────────────────────────────────────── */
+.card {
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--sika-card-shadow);
+  padding: 28px;
+  margin-bottom: 24px;
+}
+
+/* ── Form ──────────────────────────────────────────────────────────────────── */
+.form-card h2 {
+  font-size: 1.25rem;
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--sika-red);
+  display: inline-block;
+}
+
+.form-group {
+  margin-bottom: 24px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  color: var(--sika-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.required { color: var(--sika-red); }
+
+select {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 1px solid var(--sika-border);
+  border-radius: var(--radius);
+  background: white;
+  color: var(--sika-text);
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23666' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  cursor: pointer;
+}
+
+select:focus { outline: none; border-color: var(--sika-red); box-shadow: 0 0 0 3px rgba(208,2,27,0.12); }
+
+/* ── Checkbox Grid ─────────────────────────────────────────────────────────── */
+.checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 10px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--sika-border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  user-select: none;
+}
+
+.checkbox-item:hover { border-color: var(--sika-red); background: #fff5f5; }
+.checkbox-item input[type="checkbox"] { accent-color: var(--sika-red); width: 16px; height: 16px; cursor: pointer; }
+.checkbox-item span { font-size: 0.88rem; color: var(--sika-text); text-transform: capitalize; }
+
+.checkbox-item:has(input:checked) {
+  border-color: var(--sika-red);
+  background: #fff5f5;
+}
+
+/* ── Submit Button ─────────────────────────────────────────────────────────── */
+.btn-primary {
+  background: var(--sika-red);
+  color: white;
+  border: none;
+  padding: 14px 36px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.btn-primary:hover { background: #b0011a; }
+.btn-primary:active { transform: scale(0.99); }
+.btn-primary:disabled { background: #ccc; cursor: not-allowed; }
+
+/* ── Results ───────────────────────────────────────────────────────────────── */
+.results-header {
+  margin-bottom: 20px;
+}
+
+.results-header h2 {
+  font-size: 1.25rem;
+  margin-bottom: 4px;
+}
+
+.results-header p {
+  color: var(--sika-muted);
+  font-size: 0.9rem;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+/* ── Product Card ──────────────────────────────────────────────────────────── */
+.product-card {
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--sika-card-shadow);
+  padding: 22px 24px;
+  border-left: 4px solid var(--sika-border);
+  position: relative;
+  transition: box-shadow 0.2s;
+}
+
+.product-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.12); }
+.product-card.best-match { border-left-color: var(--sika-red); }
+
+.best-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: var(--sika-red);
+  color: white;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.product-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+.product-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--sika-dark);
+  flex: 1;
+}
+
+.score-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--sika-gray);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 2px solid var(--sika-border);
+}
+
+.score-circle.high { border-color: var(--sika-red); background: #fff5f5; }
+.score-circle.medium { border-color: #f57c00; background: #fff8f0; }
+
+.score-num {
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--sika-dark);
+}
+
+.score-label {
+  font-size: 0.6rem;
+  color: var(--sika-muted);
+  text-transform: uppercase;
+}
+
+.product-description {
+  font-size: 0.9rem;
+  color: var(--sika-muted);
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.match-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.tag-application { background: #fde8ea; color: var(--sika-red); }
+.tag-substrates  { background: #e3f2fd; color: #1565c0; }
+.tag-environments { background: #e8f5e9; color: var(--sika-success); }
+.tag-performance  { background: #fff3e0; color: #e65100; }
+
+/* ── Misc ──────────────────────────────────────────────────────────────────── */
+.hidden { display: none !important; }
+
+.no-results {
+  text-align: center;
+  color: var(--sika-muted);
+  padding: 40px;
+}
+
+.error-banner {
+  background: #ffebee;
+  border: 1px solid #ffcdd2;
+  color: #c62828;
+  padding: 14px 18px;
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+/* ── Loading State ─────────────────────────────────────────────────────────── */
+.btn-primary.loading::after {
+  content: '';
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255,255,255,0.4);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  margin-left: 10px;
+  vertical-align: middle;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── Footer ────────────────────────────────────────────────────────────────── */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.8rem;
+  color: var(--sika-muted);
+  border-top: 1px solid var(--sika-border);
+  background: white;
+}
+
+/* ── Responsive ────────────────────────────────────────────────────────────── */
+@media (max-width: 600px) {
+  .checkbox-grid { grid-template-columns: 1fr 1fr; }
+  .product-card-header { flex-wrap: wrap; }
+}
